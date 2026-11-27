@@ -22,7 +22,7 @@ A Windows desktop application for browsing repositories and managing everyday Gi
 ## Preview
 
 <p align="center">
-  <img src="docs/images/gitsync-preview.png" alt="GitSync Application Preview" width="850">
+  <img src="image.png" alt="GitSync Application Preview" width="850">
 </p>
 
 *Replace this image with a screenshot of your GitSync client.*
