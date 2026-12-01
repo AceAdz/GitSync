@@ -18,11 +18,17 @@ A Windows desktop application for browsing repositories and managing everyday Gi
 
 ---
 
+
+---
+
 ## Preview
 
 <p align="center">
   <img src="image.png" alt="GitSync Application Preview" width="850">
 </p>
+
+---
+
 
 ## Features
 
@@ -32,9 +38,9 @@ A Windows desktop application for browsing repositories and managing everyday Gi
 | Repository Browser | Browse your GitHub repositories |
 | Repository Management | Add and switch between local repositories |
 | Clone | Clone repositories locally |
-| Commit | Commit local changes |
+| Commit | Commit your local changes |
 | Push & Pull | Synchronise changes with GitHub |
-| Branch Management | View and manage repository branches |
+| Branch Management | View and manage branches |
 | Commit History | Browse previous commits |
 | Code Editor Integration | Detect editors and open repositories directly |
 | Dashboard | View repository information and activity |
@@ -71,3 +77,56 @@ Want to build your own copy?
 ```bash
 git clone https://github.com/AceAdz/GitSync.git
 cd GitSync
+```
+
+**2. Navigate to the source folder**
+
+```bash
+cd Src
+```
+
+**3. Install dependencies**
+
+```bash
+python -m pip install pywebview pyinstaller
+```
+
+**4. Build GitSync**
+
+```bash
+python -m PyInstaller --noconfirm --clean --onefile --windowed --name GitSync --icon=icon.ico --add-data "frontend;frontend" main.py
+```
+
+Your executable will be created at:
+
+```text
+dist/GitSync.exe
+```
+
+Git and GitHub CLI must also be installed separately for GitSync's GitHub functionality.
+
+## Development Status
+
+**GitSync is currently a work in progress.**
+
+New features, improvements and fixes are still being developed. You may encounter bugs or unfinished functionality.
+
+Contributions, suggestions and bug reports are welcome.
+
+## License
+
+GitSync is distributed under the [MIT License](LICENSE).
+
+You are free to use, modify and redistribute the software, provided the original copyright and licence notice are retained.
+
+---
+
+<div align="center">
+
+**GitSync**
+
+Developed by **AceAdz**
+
+[Repository](https://github.com/AceAdz/GitSync) · [Report an Issue](https://github.com/AceAdz/GitSync/issues)
+
+</div>
